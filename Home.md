@@ -7,8 +7,10 @@ The aim is to create a tool that allows both online and mobile application out t
 ## Goals
 
 * Small footprint
-* Best if the open source market
-* Ready to go our the box.
+* Best of the open source market
+* Ready to go out the box
+* Avoid compiling everytime a change is made.
+* Capable of one set for code or web, desktop and mobile.
 
 ## Key Features
 
@@ -18,8 +20,10 @@ The aim is to create a tool that allows both online and mobile application out t
 * No transpiling required
 * Offline capability
 * The use of promises over callback function
-* Attribute driven via the “en-?” HTML5 standard
+* Attribute driven via the “en-?”
 * Application Event Handling
 * Dynamic production build
 
 ![](http://writesoftware.co.uk/images/enginejs.png)
+
+The aim was with one download and simple install a developer can build a web application, a mobile application using phone build and a desktop application using NodeJS.
