@@ -10,7 +10,7 @@ The aim is to create a tool that allows both online and mobile application out t
 * Best of the open source market
 * Ready to go out the box
 * Avoid compiling everytime a change is made.
-* Capable of one set for code or web, desktop and mobile.
+* Capable of one set of code for web, desktop and mobile.
 
 ## Key Features
 
