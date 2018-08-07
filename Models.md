@@ -1,6 +1,6 @@
 # Models
 
-A model is where we retain the data associated with a component, however that can be create as independant elements in theor owen right.
+A model is where we retain the data associated with a component, however they can be create as independant elements in their own right.
 
 When declaring a model it has 2 parameters.
 1. The data structure in the form of a JSON object
@@ -51,6 +51,8 @@ var homeModel = new model ({
 Events are captured by adding a method to the set of methods in the options parameter.
 
 - onupdate(prop,value,oldvalue) : Called when the data is updated; 
+
+While models can be declared anywhere it is best practice to declare them in on file like models.js and locate that file in the scripts folder.
 
 
 
