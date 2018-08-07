@@ -28,6 +28,6 @@ or<br>
 
 To initate two-way we simply add the eg-observe attribute.
 
-`<input en-bind="title" en-observe="value"/>
+`<input en-bind="title" en-observe="value"/>`
 
-This means the input will pre-filled with the value of the title property in the associate model and when it changes the title property will be automatically updated.
+This means the input will pre-filled with the value of the title property in the associate model and when it changes the title property will be automatically updated. Also upon update of the propert any other bindings will be automatically updated.
