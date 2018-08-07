@@ -26,4 +26,4 @@ The aim is to create a tool that allows both online and mobile application out t
 
 ![](http://writesoftware.co.uk/images/enginejs.png)
 
-The aim was with one download and simple install a developer can build a web application, a mobile application using phone build and a desktop application using NodeJS.
+The aim was with one download and a simple installation a developer can build a web application, a mobile application using phone build and a desktop application using NodeJS.
