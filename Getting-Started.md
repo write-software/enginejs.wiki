@@ -29,3 +29,7 @@ index.html<br>
 index.js<br>
 <br>
 With the base package in place you are ready to start building your app.
+
+## Installation
+
+To install EngineJS simple download the latest release and unzip to application root folder.
