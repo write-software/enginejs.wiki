@@ -1,13 +1,13 @@
 # Basic Engine JS Concepts
 
 ### MVC (Model View Controller)
-EngineJS is component based with each component having its own model & view and the component itself becomes the controller. EngineJS lends some elements from React and Angular.
+EngineJS has its own set of primary classes from which the models, views and controllers are derived. EngineJS lends some elements from React and Angular. There is also the app class "engine" which drives the application and keeps track of all models, views and controllers.
 
-While the framework comes with a set of standard component the developer cam design their own based of class inheritance of the core component class.
+While the framework comes with a set of standard component ( controllers ) the developer can design their own based of class inheritance of the core component class.
 
-### Two-Way Data Binding
+### One-Way & Two-Way Data Binding
 
-A view can have markers that act as placehold for the data model properties.
+A view can have markers that act as placehold for the data model properties (see data binding).
 
 example:
 
@@ -17,7 +17,7 @@ Also within the view an element can be set for observation whereby any data chan
 
 example:
 
-`<input type="text" id="form1" class="form-control" en-bind="fullname}}" en-attr="value"en-observe="value">`
+`<input type="text" id="form1" class="form-control" en-bind="fullname}}" en-attr="value" en-observe="value">`
 
 Building Blocks
 
@@ -28,6 +28,7 @@ EngineJS is build on:-
 * MomentJS
 * PouchDB - CouchDB
 * Handlebars JS
+* md5
 * Font Awesome
 * Third party vendor packages
 
