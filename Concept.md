@@ -41,4 +41,4 @@ Third party packages include
 * ico rangeslider
 * tinymce
 
-All files are loaded from an index.js file which includes the application package.json file for all the dependencies. This file invokes the include function that ensure the dependencies are loaded in the correct order based on the hierarchy in the package.
+All files are loaded from an index.js file which includes the application package.json file for all the dependencies. This file invokes the include function that ensures the dependencies are loaded in the correct order based on the hierarchy in the package.
