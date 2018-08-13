@@ -2,6 +2,7 @@
 
 Before starting a project it helps to understand the file structure.
 
+<pre>
 \api<br>
 \app<br>
 &nbsp;&nbsp;&nbsp;&nbsp;\controllers<br>
@@ -27,6 +28,7 @@ Before starting a project it helps to understand the file structure.
 &nbsp;&nbsp;&nbsp;&nbsp;ui.js<br>
 index.html<br>
 index.js<br>
+</pre>
 <br>
 With the base package in place you are ready to start building your app.
 
@@ -36,7 +38,5 @@ To install EngineJS simple download the latest release and unzip to application 
 
 If you don't already have a web server installed I suggest you pop over to <a href="https://www.apachefriends.org" target="_blank">https://www.apachefriends.org</a> and get yourself XAMPP.
 
-Once that is installed, create yourself and sub folder "enginejs" under htdocs and unzip EngineJS into that folder.
-
-Then use your brower simply type in http://localhost/enginejs/
+Once that is installed, create yourself and sub folder "enginejs" under htdocs and unzip EngineJS into that folder. Then move the contents of the enginejs-master folder into the route and finally use your browser view it by simply typing in http://localhost/enginejs/
 
