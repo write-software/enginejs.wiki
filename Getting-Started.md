@@ -33,3 +33,10 @@ With the base package in place you are ready to start building your app.
 ## Installation
 
 To install EngineJS simple download the latest release and unzip to application root folder.
+
+If you don't already have a web server installed I suggest you pop over to <a href="https://www.apachefriends.org" target="_blank">https://www.apachefriends.org</a> and get yourself XAMPP.
+
+Once that is installed, create yourself and sub folder "enginejs" under htdocs and unzip EngineJS into that folder.
+
+Then use your brower simply type in http://localhost/enginejs/
+
