@@ -14,7 +14,7 @@ The aim is to create a tool that allows both online and mobile application out t
 
 ## Key Features
 
-* Model / View / Controller / Router / Services Design
+* Model / View / Controller / Router design
 * Two-Way Data Binding
 * Responsive design
 * No transpiling required
