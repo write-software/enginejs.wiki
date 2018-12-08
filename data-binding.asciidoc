@@ -12,8 +12,20 @@ So whats the difference, well the EngineJS is actually the evaluation of an expr
 
 {= product.qty * 1.5 =}
 
-Handlebars allow some conditional binding
+Handlebars allows some conditional rendering...
 
+```
+{{#if interested}}
+    {{#if paid}}
+        ...
+    {{else}}
+        ...
+    {{/if}}
+{{else}}
+    ...
+{{/if}}
+
+```
 
 ## Two-Way
 
