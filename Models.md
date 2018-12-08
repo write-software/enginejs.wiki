@@ -52,7 +52,23 @@ Events are captured by adding a method to the set of methods in the options para
 
 - onupdate(prop,value,oldvalue) : Called when the data is updated; 
 
-While models can be declared anywhere it is best practice to declare them in on file like models.js and locate that file in the scripts folder.
+While models can be declared anywhere it is best practice to declare them in one file like models.js and locate that file in the scripts folder.
+
+Also a model could have a number of array properties that can be used with components, which means you don't need a model for each list, you can simply dataBind to different properties.
+
+```
+var dataModel = new model ({
+    genders:[
+        {  text:'Male', value:'M' },
+        {  text:'Female', value:'F' }
+    ],
+    status:[
+        {  text:'New', value:'N' },
+        {  text:'Old', value:'O' }
+    ],
+},{ name:'dataModel '});
+
+```
 
 
 
