@@ -18,6 +18,7 @@ The view class is passed the HTML and a JSON option object. If no HTML is passed
 * buildView(html): Re-Render the view with new HTML content.
 * loadView(url): Promise, fetch the view HTML from the server.
 * render(selector,data, id = "", append = false, replace = false): Normally called be the controller to render the view, The selector is where the view will be rendered.
+* getElement(): This returns the base HTML element of view.
 
 ## Events
 * onupdatebind(bind,value): Triggered every time a data bind occurs.
