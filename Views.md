@@ -7,7 +7,7 @@ Example simple view
 var homeView = new view("",{ url:"./views/home.html"});
 
 ```
-The view class is passed the HTML and a JSON option object. If no HTML is passed then the view look to use the url property of the options.
+The view class is passed the HTML and a JSON option object. If no HTML is passed then the view will look to use the url property of the options.
 
 ## Options definition
 
