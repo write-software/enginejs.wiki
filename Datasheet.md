@@ -1,0 +1,1 @@
+The Datasheet component is a wrapper around a table element.
