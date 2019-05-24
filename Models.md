@@ -8,7 +8,6 @@ When declaring a model it has 2 parameters.
    - name
    - methods
    - autostore
-   - state
 
 ### Example
 
@@ -29,14 +28,14 @@ var homeModel = new model ({
 - Name : All models have a name if one is not provided the system will generate one.
 - Methods : These are user defined method that you design to help manipulate the data.
 - autostore : With this set to TRUE the model data is written to local storage ever time the data changes and retreived next time the model is created.
-- state : The init state of the model.
 
 ## Standard Methods
-- getState()
-- changeState(value)
+- getData() : Get the whole model data object.
+- setData(dataObj) : Set the whole data object.
+- notify(prop) : This method allows you to force an update of all the binds and therefore all the components using the model.
 - get(prop)
-- set(prop,value,updateBinds) : Update the binds for just this data property.
-- sync() : Notify all associate components that they should up date all their data binding.
+- set(prop,value,updateBinds = true, force = false) : Update the binds for just this data property. The force property will force a bind update when the new valus is the same as the old one.
+- put(prop, value) : PUT is like set but without update of binds.
 - applyJSON(json,exclude) : Applys the elements of the JSON object with model the data, excluding and keys found in the exclude string. This does not fire any data binding.
 - push(prop,value) : Used where the property is an array
 - pop(prop)
