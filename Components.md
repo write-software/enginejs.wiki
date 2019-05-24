@@ -50,7 +50,8 @@ var myModel= new model({
 
 ```
 To add this to your view just include a tag.
-
+```
 <selCarType></selCarType>
+```
 
-Where ever you need to render the selection.
+Where ever you need to render the component.
